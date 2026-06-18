@@ -237,10 +237,22 @@ nav{
   grid-column:2;grid-row:1;
   margin-top:0;
   grid-template-columns:1fr 1fr;
+  gap:16px;
   align-self:end;
 }
-.hero-stats .si{padding:20px 24px}
-.hero-stats .sn{font-size:clamp(36px,4vw,48px)}
+.hero-stats .si.card{
+  background:transparent url('../assets/textboxes/textbox_blue.png') no-repeat center / 100% 100%!important;
+  border:none!important;border-radius:8px;
+  padding:24px 20px 24px 36px;
+  box-shadow:none;
+  transition:transform 0.2s ease,box-shadow 0.2s ease;
+}
+.hero-stats .si.card:hover{
+  box-shadow:0 8px 24px rgba(0,0,0,0.08);
+  transform:translateY(-2px);
+}
+.hero-stats .sn{font-size:clamp(36px,4vw,48px);color:var(--k)}
+.hero-stats .sl2{font-size:12px;font-weight:600;color:var(--k)}
 .hero h1{
   font-size:clamp(38px,calc(100vw * 58 / var(--hero-w)),58px);
   font-weight:700;letter-spacing:-0.04em;line-height:0.95;
