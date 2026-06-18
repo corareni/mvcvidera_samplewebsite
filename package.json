@@ -1,0 +1,10 @@
+{
+  "name": "mvc-videra-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MVC Videra 2026 Preview — local development",
+  "scripts": {
+    "dev": "npx --yes serve . -l 3000",
+    "start": "npm run dev"
+  }
+}

@@ -1,0 +1,1127 @@
+<!--
+    templateType: page
+    isAvailableForNewContent: true
+    label: MVC Videra 2026 Preview
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mvc videra — Managed Technology Services</title>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.development.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.development.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.2/babel.min.js"></script>
+</head>
+<body data-page="home">
+<!-- NAV -->
+<nav>
+  <div class="logo" onclick="show('home')">
+    <img class="logo-img" src="assets/mvc videra logos/mvc-videra_logotype.svg" alt="mvc videra">
+  </div>
+  <div class="nav-center">
+    <button class="np" data-page="managed-services" onclick="show('managed-services')">Managed Services</button>
+    <button class="np" data-page="solutions" onclick="show('solutions')">Solutions</button>
+    <button class="np" data-page="industries" onclick="show('industries')">Industries</button>
+    <button class="np" data-page="hummingbird" onclick="show('hummingbird')">Hummingbird</button>
+    <button class="np" data-page="case-studies" onclick="show('case-studies')">Case Studies</button>
+    <button class="np" data-page="about" onclick="show('about')">About</button>
+    <button class="np" data-page="simulator" onclick="show('simulator')">Estimator</button>
+  </div>
+  <div class="nav-right">
+    <button class="ncta" onclick="show('contact')">Talk to Us</button>
+  </div>
+</nav>
+
+<!-- SHARED FOOTER TEMPLATE -->
+<template id="ft-tmpl">
+<footer>
+  <div class="fg">
+    <div class="footer-brand"><div class="footer-logo"><img src="assets/mvc videra logos/mvc-videra_logotype.svg" alt="mvc videra"></div><p class="fd">A service company dedicated to providing peace of mind in planning, implementing, and managing global collaboration flow.</p><img class="hb-powered-tag hb-powered-tag-footer" src="assets/hummingbird/hummingbirdtag.png" alt="Powered by Hummingbird"></div>
+    <div class="fc"><h5>Services</h5><ul>
+      <li><a onclick="show('managed-services')">Managed Services</a></li>
+      <li><a onclick="show('solutions')">AV Integration</a></li>
+      <li><a onclick="show('solutions')">UCC Solutions</a></li>
+      <li><a onclick="show('industries')">Digital Signage</a></li>
+      <li><a onclick="show('industries')">Sovereign & Secure</a></li>
+      <li><a onclick="show('simulator')">Pricing Estimator</a></li>
+    </ul></div>
+    <div class="fc"><h5>Platform</h5><ul>
+      <li><a onclick="show('hummingbird')">Hummingbird</a></li>
+      <li><a onclick="show('hummingbird')">Monitoring</a></li>
+      <li><a onclick="show('hummingbird')">Automation</a></li>
+      <li><a onclick="show('case-studies')">Case Studies</a></li>
+    </ul></div>
+    <div class="fc"><h5>Company</h5><ul>
+      <li><a onclick="show('about')">About Us</a></li>
+      <li><a onclick="show('about')">Careers</a></li>
+      <li><a onclick="show('contact')">Contact</a></li>
+      <li><a style="color:rgba(255,255,255,0.22);font-size:11px">Privacy Policy</a></li>
+      <li><a style="color:rgba(255,255,255,0.22);font-size:11px">Impressum</a></li>
+    </ul></div>
+  </div>
+  <div class="fbot">
+    <span class="fleg">&copy; 2026 MVC Videra GmbH. All rights reserved. mvcvidera.com</span>
+    <div class="fcerts">
+      <img class="fcert-img" src="assets/certifications/iso-9001.png" alt="ISO 9001 Certified">
+      <img class="fcert-img" src="assets/certifications/iso-27001.png" alt="ISO 27001 Certified">
+      <img class="fcert-img" src="assets/certifications/AVIXA_CTS_Color_RGB.png" alt="AVIXA CTS Certified">
+    </div>
+  </div>
+</footer>
+</template>
+
+<template id="partner-track-tmpl">
+  <img class="partner-logo partner-logo-scale-90" src="assets/partners/Microsoft_Office_Teams_(2025–present).svg.png" alt="Microsoft Teams" loading="lazy">
+  <img class="partner-logo partner-logo-wide" src="assets/partners/logo_lockup_hp_poly_cmyk.png" alt="HP Poly" loading="lazy">
+  <img class="partner-logo partner-logo-scale-180" src="assets/partners/Crestron-Logo.png" alt="Crestron" loading="lazy">
+  <img class="partner-logo partner-logo-scale-50" src="assets/partners/Extron_Logo.png" alt="Extron" loading="lazy">
+  <img class="partner-logo" src="assets/partners/Logitech-Logo.png" alt="Logitech" loading="lazy">
+  <img class="partner-logo partner-logo-scale-150" src="assets/partners/shure-logo-svg-vector.svg" alt="Shure" loading="lazy">
+  <img class="partner-logo partner-logo-scale-60" src="assets/partners/Pexip-Logo-Black-RGB.png" alt="Pexip" loading="lazy">
+  <img class="partner-logo partner-logo-scale-110" src="assets/partners/Barco-Logo.png" alt="Barco" loading="lazy">
+  <img class="partner-logo partner-logo-wide" src="assets/partners/sharp-nec-displays-logo.png.webp" alt="Sharp NEC Display Solutions" loading="lazy">
+  <img class="partner-logo partner-logo-scale-120" src="assets/partners/lg-logo-partnership-with-bang-olufsen-yields-top-class-1.png" alt="LG" loading="lazy">
+  <img class="partner-logo partner-logo-scale-225" src="assets/partners/samsung-logo-png-transparent.png" alt="Samsung" loading="lazy">
+  <img class="partner-logo partner-logo-scale-120" src="assets/partners/mpccf1wftzy6a0lp1gc.png" alt="Grassfish" loading="lazy">
+</template>
+
+<!-- ═══════════════════════════════════════════════
+     HOME
+═══════════════════════════════════════════════ -->
+<div id="page-home" class="page active">
+  <div class="hero">
+    <div class="hero-layout">
+      <div class="hero-content">
+        <div class="hero-top">
+          <span class="ey">Managed Technology Services — Europe</span>
+          <h1><span class="hero-blue">We manage your<br>technology estate.</span><br><span class="hero-black">Every site.<br>Every device.</span></h1>
+        </div>
+        <div class="br">
+          <button class="btn bp" onclick="show('contact')">Book a Discovery Call</button>
+          <button class="btn bw" onclick="show('hummingbird')">See Hummingbird &rarr;</button>
+        </div>
+      </div>
+      <div class="hero-side">
+        <p class="hero-lead"><span class="hero-lead-accent">AV, UCC, and digital signage</span><span>monitored, managed, and kept running by experts.</span><span>Powered by Hummingbird. Built for enterprise at scale.</span></p>
+      </div>
+    </div>
+    <div class="stat-bar">
+      <div class="si"><div class="sn">98<span>.5%</span></div><div class="sl2">Average estate uptime delivered</div></div>
+      <div class="si"><div class="sn">60<span>%</span></div><div class="sl2">Reduction in reactive tickets</div></div>
+      <div class="si"><div class="sn">24<span>/7</span></div><div class="sl2">Remote monitoring &amp; response</div></div>
+      <div class="si"><div class="sn">&euro;12<span>M</span></div><div class="sl2">Infineon contract renewed 2026</div></div>
+    </div>
+  </div>
+
+  <div class="ps ps-marquee">
+    <span class="ps-lab">Technology Partners</span>
+    <div class="marquee-wrap">
+      <div class="marquee-track"></div>
+    </div>
+  </div>
+
+  <div class="sec sec-accent-pu sec-services-home sec-band-fixed">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:40px;flex-wrap:wrap;gap:14px">
+      <div><span class="ey ey-accent-pu">What We Do</span><h2 class="st">Operator of technology<br>environments.</h2></div>
+      <button class="btn bb" onclick="show('managed-services')">All services &rarr;</button>
+    </div>
+    <div class="g3">
+      <div class="card card-tint-pu" onclick="show('hummingbird')" style="cursor:pointer"><div class="ci ci-pu"><svg class="ico"><use href="assets/icons.svg#i-monitor"/></svg></div><h3>Managed Services</h3><p>24/7 monitoring, remote resolution, and proactive management of your full AV and signage estate — powered by Hummingbird.</p></div>
+      <div class="card card-tint-pk" onclick="show('solutions')" style="cursor:pointer"><div class="ci ci-pk"><svg class="ico"><use href="assets/icons.svg#i-video"/></svg></div><h3>AV Integration</h3><p>Design, deployment, and commissioning of meeting rooms, collaboration spaces, and presentation environments across any scale.</p></div>
+      <div class="card card-tint-bl" onclick="show('industries')" style="cursor:pointer"><div class="ci ci-bl"><svg class="ico"><use href="assets/icons.svg#i-display"/></svg></div><h3>Digital Signage</h3><p>End-to-end management of retail, DOOH, and corporate signage networks — from media player to screen, at any number of locations.</p></div>
+      <div class="card card-tint-te" onclick="show('solutions')" style="cursor:pointer"><div class="ci ci-te"><svg class="ico"><use href="assets/icons.svg#i-chat"/></svg></div><h3>UCC Solutions</h3><p>Scalable unified communications for the hybrid enterprise. Cisco, Microsoft Teams, Pexip, and platform-agnostic delivery.</p></div>
+      <div class="card card-tint-gr" onclick="show('industries')" style="cursor:pointer"><div class="ci ci-gr"><svg class="ico"><use href="assets/icons.svg#i-lock"/></svg></div><h3>Sovereign &amp; Secure</h3><p>Data residency, air-gapped UCC, and security-hardened platforms for government and regulated industries.</p></div>
+      <div class="card card-tint-hot" onclick="show('managed-services')" style="cursor:pointer"><div class="ci ci-hot"><svg class="ico"><use href="assets/icons.svg#i-wrench"/></svg></div><h3>Professional Services</h3><p>Project management, commissioning, and on-site delivery by certified engineers across DACH, Nordics, UK and beyond.</p></div>
+    </div>
+  </div>
+
+  <div class="sec sec-accent-gr sec-hummingbird-home sec-band-fixed">
+    <div class="g2 hummingbird-row">
+      <div class="hummingbird-col">
+        <div class="hummingbird-intro">
+          <img class="hb-powered-tag" src="assets/hummingbird/hummingbirdtag.png" alt="Powered by Hummingbird">
+          <h2 class="st wh">Full visibility.<br>Proactive control.<br><span class="acc-gr">Zero surprises.</span></h2>
+          <p class="sb wh">Our proprietary monitoring and automation platform — real-time visibility across your entire AV and signage estate from a single secure dashboard.</p>
+        </div>
+        <div class="hummingbird-foot">
+          <div class="metric-grid">
+            <div class="metric-cell"><div class="metric-val">8 min</div><div class="metric-lbl">Avg. time-to-detection</div></div>
+            <div class="metric-cell"><div class="metric-val">45%</div><div class="metric-lbl">Fewer on-site dispatches</div></div>
+            <div class="metric-cell"><div class="metric-val">98.5%</div><div class="metric-lbl">Estate uptime delivered</div></div>
+            <div class="metric-cell"><div class="metric-val">60%</div><div class="metric-lbl">Fewer manual tickets</div></div>
+          </div>
+          <button class="btn bp" onclick="show('hummingbird')">Explore Hummingbird</button>
+        </div>
+      </div>
+      <div class="hbd">
+        <div class="hbd-h">
+          <div class="hbd-brand">
+            <img class="hb-logo-lockup" src="assets/hummingbird/logo-lockup.svg" alt="Hummingbird">
+          </div>
+          <span class="lb"><span class="ld"></span>Live</span>
+        </div>
+        <div class="hbr">
+          <div class="hbri"><span class="hbri-n">Berlin HQ — Board Room A</span><span class="hs ok">Healthy</span></div>
+          <div class="hbri"><span class="hbri-n">Munich — Conference Room 4</span><span class="hs ok">Healthy</span></div>
+          <div class="hbri"><span class="hbri-n">Frankfurt — Retail Display 12</span><span class="hs wa">Alert</span></div>
+          <div class="hbri"><span class="hbri-n">Hamburg — Collab Suite</span><span class="hs ok">Healthy</span></div>
+          <div class="hbri"><span class="hbri-n">Stockholm — Town Hall Screen</span><span class="hs ok">Healthy</span></div>
+          <div class="hbri"><span class="hbri-n">London — DOOH Node 7</span><span class="hs fx">Resolving</span></div>
+          <div class="hbri"><span class="hbri-n">Amsterdam — Teams Room B</span><span class="hs ok">Healthy</span></div>
+          <div class="hbri"><span class="hbri-n">Helsinki — Lobby Display</span><span class="hs ok">Healthy</span></div>
+        </div>
+        <div class="hbf"><span class="hbu">Estate uptime: <strong>98.5%</strong></span><span style="font-size:9px;color:rgba(255,255,255,0.18)">Updated 12s ago</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Case study preview -->
+  <div class="sec sec-accent-or sec-case-studies-home sec-band-fixed">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:36px;flex-wrap:wrap;gap:14px">
+      <div><span class="ey ey-accent-or">Proven Delivery</span><h2 class="st">Trusted by Europe's<br>leading enterprises.</h2></div>
+      <button class="btn bb" onclick="show('case-studies')">All case studies &rarr;</button>
+    </div>
+    <div class="g3">
+      <div class="card" onclick="show('case-studies')" style="cursor:pointer">
+        <div style="font-size:19px;font-weight:700;letter-spacing:-0.4px;margin-bottom:6px">Infineon Technologies</div>
+        <span class="tag tgr">UCC Managed Services</span>
+        <p style="font-size:12px;line-height:1.6;color:var(--muted);margin:10px 0 14px">340-room MTR upgrade Q4 2025. &euro;12M contract renewed January 2026. Decade-long partnership across voice, video, and contact centre.</p>
+        <div style="font-size:18px;font-weight:700;color:var(--gr)">&euro;12M</div>
+        <div style="font-size:10px;color:var(--gy)">Contract value renewed 2026</div>
+      </div>
+      <div class="card" onclick="show('case-studies')" style="cursor:pointer">
+        <div style="font-size:19px;font-weight:700;letter-spacing:-0.4px;margin-bottom:6px">Vattenfall</div>
+        <span class="tag tbl">Enterprise AV Framework</span>
+        <p style="font-size:12px;line-height:1.6;color:var(--muted);margin:10px 0 14px">10-year framework agreement. 2,000 collaboration spaces designed and deployed across Vattenfall's European estate.</p>
+        <div style="font-size:18px;font-weight:700;color:var(--te)">2,000</div>
+        <div style="font-size:10px;color:var(--gy)">Spaces under managed framework</div>
+      </div>
+      <div class="card" onclick="show('case-studies')" style="cursor:pointer">
+        <div style="font-size:19px;font-weight:700;letter-spacing:-0.4px;margin-bottom:6px">Porsche / Volkswagen</div>
+        <span class="tag tor">Embedded Advisory</span>
+        <p style="font-size:12px;line-height:1.6;color:var(--muted);margin:10px 0 14px">On-site embedded teams at Wolfsburg and Stuttgart. Annual value exceeding &euro;600,000. Relationship deepens year on year.</p>
+        <div style="font-size:18px;font-weight:700;color:var(--or)">&euro;600k+</div>
+        <div style="font-size:10px;color:var(--gy)">Annual embedded advisory value</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Estimator teaser -->
+  <div class="sec sec-accent-pk sec-estimator-home sec-band-fixed">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px">
+      <div>
+        <span class="ey ey-accent-pk">Pricing Estimator</span>
+        <h2 class="st" style="margin-bottom:8px">Estimate your managed<br>service investment.</h2>
+        <p style="font-size:13px;max-width:420px">Configure room types, service tiers, and contract model. Get an instant indicative price powered by our BOM catalogue.</p>
+      </div>
+      <button class="btn bp" onclick="show('simulator')">Open Estimator &rarr;</button>
+    </div>
+  </div>
+
+  <div class="ctab">
+    <h2>Ready to manage<br>your technology estate?</h2>
+    <p>Book a discovery call. No obligation — just a clear conversation about your environment.</p>
+    <div class="br" style="justify-content:center">
+      <button class="btn bp" onclick="show('contact')">Book a Discovery Call</button>
+      <button class="btn bw" onclick="show('hummingbird')">Learn about Hummingbird</button>
+    </div>
+  </div>
+  <div id="ft-home"></div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     MANAGED SERVICES
+═══════════════════════════════════════════════ -->
+<div id="page-managed-services" class="page">
+  <div class="sh sh-accent-gr sh-ms-services sec-band-fixed">
+    <div class="ms-hero-intro">
+      <span class="ey ey-accent-gr">Services</span>
+      <h1>Managed Support<br><span class="acc">Services.</span></h1>
+      <p>Proactive monitoring, remote resolution, and on-site expertise to ensure maximum uptime and performance across your AV, UCC, and signage estate.</p>
+    </div>
+    <div class="ms-hero-partners">
+      <span class="ms-hero-partners-lab">Partners</span>
+      <div class="ms-hero-partners-logos">
+        <img class="partner-logo partner-logo-scale-90" src="assets/partners/ServiceNow_logo.svg.png" alt="ServiceNow" loading="lazy">
+        <img class="partner-logo partner-logo-scale-120" src="assets/partners/lg-logo-partnership-with-bang-olufsen-yields-top-class-1.png" alt="LG" loading="lazy">
+        <img class="partner-logo partner-logo-scale-90" src="assets/partners/Cisco_logo.svg.png" alt="Cisco" loading="lazy">
+        <img class="partner-logo partner-logo-ms-poly" src="assets/partners/logo_lockup_hp_poly_cmyk.png" alt="Poly" loading="lazy">
+        <img class="partner-logo partner-logo-ms-brightsign" src="assets/partners/BrightSignLogo_purple_1200x627.png.webp" alt="BrightSign" loading="lazy">
+        <img class="partner-logo partner-logo-ms-logitech" src="assets/partners/Logitech-Logo.png" alt="Logitech" loading="lazy">
+        <img class="partner-logo partner-logo-ms-samsung" src="assets/partners/samsung-logo-png-transparent.png" alt="Samsung" loading="lazy">
+        <img class="partner-logo partner-logo-scale-90" src="assets/partners/Q-SYS_-_blue-grey-horizon.png" alt="Q-SYS" loading="lazy">
+      </div>
+    </div>
+  </div>
+  <div class="sec sec-accent-pu">
+    <span class="ey ey-accent-pu">Service Offerings</span><h2 class="st">Three tiers. One managed service.</h2>
+    <div class="ms-service-tiers">
+      <div class="card"><div class="ci ci-pu"><svg class="ico"><use href="assets/icons.svg#i-laptop"/></svg></div><div class="ms-service-tier-body"><h3>Support Services</h3><p>Multi-tier support from service desk to escalation engineers. Ticketing, triage, diagnostics, and vendor coordination — so your team doesn't have to.</p></div></div>
+      <div class="card"><div class="ci ci-gr"><svg class="ico"><use href="assets/icons.svg#i-monitor"/></svg></div><div class="ms-service-tier-body"><h3>Remote Managed Services</h3><p>Full visibility and proactive control via remote monitoring through Hummingbird. Alerts before users notice. Resolution before tickets are raised.</p></div></div>
+      <div class="card"><div class="ci ci-or"><svg class="ico"><use href="assets/icons.svg#i-wrench"/></svg></div><div class="ms-service-tier-body"><h3>On-Site Managed Services</h3><p>Dedicated engineers, SLAs, and local service backed by our pan-European delivery network. The right person, at the right site, at the right time.</p></div></div>
+    </div>
+  </div>
+  <div class="sec sec-accent-bl sec-benefits-ms sec-band-fixed">
+    <span class="ey ey-accent-bl">Benefits</span><h2 class="st">Why MVC Videra<br>for managed services?</h2>
+    <div class="benefit-grid">
+      <div class="benefit-cell"><div class="ci ci-gr"><svg class="ico"><use href="assets/icons.svg#i-check"/></svg></div><h4>Proactive Resolution</h4><p>Issues identified and resolved before they reach users through continuous Hummingbird monitoring.</p></div>
+      <div class="benefit-cell"><div class="ci ci-bl"><svg class="ico"><use href="assets/icons.svg#i-chart"/></svg></div><h4>Transparent Reporting</h4><p>Monthly SLA reports, uptime metrics, and incident logs delivered automatically. No surprises at review time.</p></div>
+      <div class="benefit-cell"><div class="ci ci-pu"><svg class="ico"><use href="assets/icons.svg#i-cert"/></svg></div><h4>Certified Engineers</h4><p>AVIXA CTS, Cisco, Microsoft, and vendor-certified teams. The right expertise for every platform in your estate.</p></div>
+      <div class="benefit-cell"><div class="ci ci-or"><svg class="ico"><use href="assets/icons.svg#i-globe"/></svg></div><h4>Pan-European Reach</h4><p>Remote teams and on-site engineers across DACH, Nordics, UK, and beyond. One service, every geography.</p></div>
+      <div class="benefit-cell"><div class="ci ci-te"><svg class="ico"><use href="assets/icons.svg#i-gear"/></svg></div><h4>Vendor-Neutral</h4><p>Cisco, Samsung, Microsoft, Q-SYS — one service partner for your whole estate, regardless of manufacturer.</p></div>
+      <div class="benefit-cell"><div class="ci ci-hot"><svg class="ico"><use href="assets/icons.svg#i-trend"/></svg></div><h4>Lifecycle Planning</h4><p>Asset tracking and firmware data from Hummingbird gives you the insight to plan replacements before failures occur.</p></div>
+    </div>
+  </div>
+  <div class="sec sec-accent-or sec-pro-services-ms sec-band-fixed">
+    <span class="ey ey-accent-or">Professional Services</span><h2 class="st">Expert-led planning,<br>design and delivery.</h2>
+    <div class="g2 pro-services-grid">
+      <div class="vlist">
+        <div class="vi"><div class="vicon ci-pu"><svg class="ico"><use href="assets/icons.svg#i-compass"/></svg></div><div><div class="vt">Consultancy</div><div class="vd">Technology selection, strategy alignment, and system architecture to meet your long-term business and IT goals.</div></div></div>
+        <div class="vi"><div class="vicon ci-gr"><svg class="ico"><use href="assets/icons.svg#i-layout"/></svg></div><div><div class="vt">Solution Design</div><div class="vd">From scoping documents to CAD layouts — comprehensive and scalable AV and digital signage designs tailored to your environment.</div></div></div>
+        <div class="vi"><div class="vicon ci-or"><svg class="ico"><use href="assets/icons.svg#i-plug"/></svg></div><div><div class="vt">Integration &amp; Installation</div><div class="vd">Expert teams assemble and pre-configure systems off-site for clean, controlled installation with minimal disruption.</div></div></div>
+        <div class="vi"><div class="vicon ci-bl"><svg class="ico"><use href="assets/icons.svg#i-book"/></svg></div><div><div class="vt">Training &amp; Handover</div><div class="vd">Full user training, documentation, and structured handover — your team and ours aligned from day one.</div></div></div>
+      </div>
+      <div class="card pro-services-card">
+        <h4>Why Choose MVC for Services</h4>
+        <div class="pro-services-highlights">
+          <div class="pro-services-dots" aria-hidden="true">
+            <img src="assets/components/Components Website 60:100.png" alt="">
+          </div>
+          <ul class="pro-services-checklist">
+            <li>
+              <div class="ps-check-heading">End-to-end delivery</div>
+              <div class="ps-check-desc">From design through to managed support — one accountable partner.</div>
+            </li>
+            <li>
+              <div class="ps-check-heading">Certified project teams</div>
+              <div class="ps-check-desc">AVIXA, CTS, Prince2 and vendor-certified specialists on every engagement.</div>
+            </li>
+            <li>
+              <div class="ps-check-heading">Global execution, local knowledge</div>
+              <div class="ps-check-desc">Scalable delivery across Europe with regional teams on the ground.</div>
+            </li>
+            <li>
+              <div class="ps-check-heading">ISO 9001 certified</div>
+              <div class="ps-check-desc">Quality management applied consistently across every project phase.</div>
+            </li>
+            <li>
+              <div class="ps-check-heading">Documented processes</div>
+              <div class="ps-check-desc">Repeatable delivery with full documentation and audit trail.</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ps ps-marquee">
+    <span class="ps-lab">Technology Partners</span>
+    <div class="marquee-wrap"><div class="marquee-track"></div></div>
+  </div>
+  <div class="ctab"><h2>Need managed support<br>for your estate?</h2><p>Tell us about your environment and we'll design the right service model.</p><button class="btn bp" onclick="show('contact')">Talk to Our Team</button></div>
+  <div id="ft-ms"></div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     SOLUTIONS
+═══════════════════════════════════════════════ -->
+<div id="page-solutions" class="page">
+  <div class="sh sh-accent-pu sh-solutions-hero">
+    <span class="ey ey-accent-pu">Solutions</span>
+    <h1>Technology solutions<br><span class="acc">built to perform.</span></h1>
+    <p>AV integration, unified communications, corporate comms, and sovereign platforms — designed for enterprise, delivered at scale.</p>
+  </div>
+  <div class="sec sec-accent-pu sec-av-integration sec-band-fixed">
+    <span class="ey ey-accent-pk">Audio Visual Integration</span><h2 class="st">Every environment,<br><span class="acc">perfectly equipped.</span></h2>
+    <p class="sb">We design and implement AV technology solutions for all environments, ensuring seamless communication and collaboration.</p>
+    <div class="av-integration-list">
+      <div class="card av-integration-card"><div class="ci ci-pk"><svg class="ico"><use href="assets/icons.svg#i-users"/></svg></div><div class="av-integration-card-body"><h3>Meeting Rooms</h3><p>Effective communication for hybrid teams — integrating digital and physical workforce with reliable, easy-to-use AV.</p></div></div>
+      <div class="card av-integration-card"><div class="ci ci-pk"><svg class="ico"><use href="assets/icons.svg#i-video"/></svg></div><div class="av-integration-card-body"><h3>Conference Rooms</h3><p>Dedicated conferencing spaces for clients, on-site teams, and virtual participants — built for clarity, reliability, and ease of use.</p></div></div>
+      <div class="card av-integration-card"><div class="ci ci-pk"><svg class="ico"><use href="assets/icons.svg#i-display"/></svg></div><div class="av-integration-card-body"><h3>DV-LED &amp; Display</h3><p>Large-format LED displays and video walls for boardrooms, lobbies, and specialist environments. Vendor-neutral specification.</p></div></div>
+      <div class="card av-integration-card"><div class="ci ci-pk"><svg class="ico"><use href="assets/icons.svg#i-book"/></svg></div><div class="av-integration-card-body"><h3>Lecture &amp; Training</h3><p>Education and training spaces with integrated AV, recording, and hybrid participation — from single-site to multi-campus delivery.</p></div></div>
+      <div class="card av-integration-card"><div class="ci ci-pk"><svg class="ico"><use href="assets/icons.svg#i-monitor"/></svg></div><div class="av-integration-card-body"><h3>Broadcast &amp; Media</h3><p>Broadcast-grade environments for internal and external communications — from executive video studios to full production control rooms.</p></div></div>
+      <div class="card av-integration-card"><div class="ci ci-pk"><svg class="ico"><use href="assets/icons.svg#i-layout"/></svg></div><div class="av-integration-card-body"><h3>Specialist Spaces</h3><p>Control rooms, command centres, simulation environments, and unique workspace types requiring bespoke AV design.</p></div></div>
+    </div>
+  </div>
+  <div class="sec sec-accent-bl sec-ucc-solutions sec-band-fixed">
+    <span class="ey ey-accent-bl">Unified Collaboration</span><h2 class="st">UCC Solutions.</h2>
+    <p class="sb">Scalable, secure collaboration platforms for the hybrid enterprise — deployed and managed by our certified teams.</p>
+    <div class="g3">
+      <div class="card dk"><h3>Cisco Webex</h3><p>Video conferencing, messaging, and hybrid meeting capabilities on Cisco's enterprise collaboration platform — fully managed.</p></div>
+      <div class="card dk"><h3>Microsoft Teams Rooms</h3><p>End-to-end MTR deployments — hardware specification, configuration, integration, and ongoing managed support.</p></div>
+      <div class="card dk"><h3>Pexip Interoperability</h3><p>Teams and Webex rooms connected seamlessly with any external participant on any platform — gateway deployment and management.</p></div>
+      <div class="card dk"><h3>Telephony &amp; VoIP</h3><p>Teams Phone, Cisco PSTN, and enterprise telephony infrastructure for remote and in-office staff.</p></div>
+      <div class="card dk"><h3>Contact Centre</h3><p>Customer-facing contact centre technology — deployment, integration, and ongoing managed support at scale.</p></div>
+      <div class="card dk"><h3>Sovereign Platforms</h3><p>Data residency, air-gapped UCC, and security-hardened platforms for government, defence, and regulated industries.</p></div>
+    </div>
+  </div>
+  <div class="sec sec-accent-or sec-corp-comms sec-band-fixed">
+    <span class="ey ey-accent-or">Corporate Communications</span>
+    <h2 class="st">Connect your workforce<br>across every screen.</h2>
+    <p class="sb">End-to-end corporate comms — office screens, employee apps, and internal broadcast, deployed and managed at enterprise scale.</p>
+    <div class="vlist corp-comms-list">
+      <div class="vi"><div class="vicon ci-or"><svg class="ico"><use href="assets/icons.svg#i-display"/></svg></div><div><div class="vt">Digital Signage</div><div class="vd">Consistent branded messaging across office screens. Premium displays, secure user management, SSO integration, and fully supported rollout with training and branding.</div></div></div>
+      <div class="vi"><div class="vicon ci-bl"><svg class="ico"><use href="assets/icons.svg#i-laptop"/></svg></div><div><div class="vt">Employee Apps</div><div class="vd">Extend digital signage to personal devices with secure, mobile-ready access to personalised content, room booking, and wayfinding.</div></div></div>
+      <div class="vi"><div class="vicon ci-pu"><svg class="ico"><use href="assets/icons.svg#i-video"/></svg></div><div><div class="vt">IPTV &amp; Broadcast</div><div class="vd">Internal broadcast channels, live event distribution, and managed IPTV — centralised control, zero complexity for end users.</div></div></div>
+      <div class="vi"><div class="vicon ci-gr"><svg class="ico"><use href="assets/icons.svg#i-layout"/></svg></div><div><div class="vt">Tailored</div><div class="vd">Solutions adapted to technical requirements, workplace culture, and brand guidelines.</div></div></div>
+      <div class="vi"><div class="vicon ci-te"><svg class="ico"><use href="assets/icons.svg#i-lock"/></svg></div><div><div class="vt">Secure</div><div class="vd">Platforms selected for compliance, data integrity, and enterprise IT governance.</div></div></div>
+      <div class="vi"><div class="vicon ci-hot"><svg class="ico"><use href="assets/icons.svg#i-globe"/></svg></div><div><div class="vt">Scalable</div><div class="vd">Enterprise-ready architecture from single office to global rollout.</div></div></div>
+    </div>
+  </div>
+  <div class="ps ps-marquee">
+    <span class="ps-lab">Technology Partners</span>
+    <div class="marquee-wrap">
+      <div class="marquee-track"></div>
+    </div>
+  </div>
+  <div class="ctab"><h2>Ready to elevate<br>your collaboration?</h2><p>Talk to our team about the right solution for your environment.</p><div class="br" style="justify-content:center"><button class="btn bp" onclick="show('contact')">Talk to Our Team</button><button class="btn bw" onclick="show('simulator')">Price Your Project</button></div></div>
+  <div id="ft-sol"></div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     INDUSTRIES
+═══════════════════════════════════════════════ -->
+<div id="page-industries" class="page">
+  <div class="sh sh-accent-or sh-industries-hero sec-band-fixed">
+    <span class="ey ey-accent-or">Industries</span>
+    <h1>Specialist knowledge.<br><span class="acc">Every sector.</span></h1>
+    <p>Retail, DOOH, public spaces, and sovereign environments — deep sector experience in every deployment.</p>
+  </div>
+  <div class="sec sec-accent-hot sec-ind-retail sec-band-fixed">
+    <span class="ey ey-accent-ye">Retail</span><h2 class="st">Retail technology that<br>drives engagement and revenue.</h2>
+    <p class="sb">From menu boards to in-store signage — we design, deploy, and manage retail technology that performs reliably at every location.</p>
+    <div class="g4">
+      <div class="card"><h3>QSR &amp; Food Service</h3><p>Digital menu boards, promotional displays, and order status screens with dayparting, pricing updates, and brand content across all locations.</p></div>
+      <div class="card"><h3>Fashion &amp; Apparel</h3><p>Immersive brand experiences with digital signage across storefronts, fitting rooms, and promotional zones.</p></div>
+      <div class="card"><h3>Grocery &amp; Supermarket</h3><p>Price update displays, promotional screens, self-service kiosks, and wayfinding — all monitored through Hummingbird.</p></div>
+      <div class="card"><h3>Banking &amp; Financial</h3><p>Compliant, brand-safe digital communications for branch environments — queue management, product promotion, regulatory content.</p></div>
+    </div>
+  </div>
+  <div class="sec sec-accent-pu sec-ind-dooh sec-band-fixed">
+    <span class="ey ey-accent-gr">DOOH &amp; Public Spaces</span><h2 class="st">High-impact digital<br>out-of-home at scale.</h2>
+    <p class="sb">From LED cubes to transport hubs — design, deployment, and Hummingbird-backed managed support for public space technology.</p>
+    <div class="g3">
+      <div class="card"><h3>DOOH Networks</h3><p>End-to-end DOOH setups — screens, media players, CMS integration, and content scheduling for high-traffic environments.</p></div>
+      <div class="card"><h3>Public Spaces</h3><p>LED cubes, information screens, and wayfinding — backed by Hummingbird monitoring for uptime and remote content control.</p></div>
+      <div class="card"><h3>Transport &amp; Infrastructure</h3><p>Passenger information systems, platform displays, and operational screens for airports, stations, and transit networks.</p></div>
+    </div>
+  </div>
+  <div class="sec sec-accent-te sec-ind-sovereign sec-band-fixed">
+    <div class="sovereign-section-row">
+      <div class="sovereign-intro">
+        <span class="ey ey-accent-te">Sovereign &amp; Secure</span>
+        <h2 class="st">Built for government<br>and regulated sectors.</h2>
+        <p class="sb">Data residency, air-gapped architecture, and security-hardened platforms for public sector, defence, and regulated industries. Including sovereign deployments for Valtori, Finland's government ICT centre.</p>
+      </div>
+      <div class="sovereign-flow">
+        <div class="sovereign-flow-vertical">
+          <div class="sovereign-vertical-bar">
+            <img src="assets/components/3er Vertical Even.png" alt="">
+          </div>
+          <div class="sovereign-vertical-slots">
+            <div class="sovereign-slot">
+              <div class="card sovereign-card">
+                <h3>Government &amp; Public Sector</h3>
+                <p>Sovereign UCC and AV deployments for ministries, agencies, and government bodies — compliant with national data residency and security standards.</p>
+              </div>
+            </div>
+            <div class="sovereign-slot">
+              <div class="card sovereign-card">
+                <h3>Healthcare</h3>
+                <p>GDPR-compliant communications infrastructure, patient information systems, and clinical collaboration environments.</p>
+              </div>
+            </div>
+            <div class="sovereign-slot">
+              <div class="card sovereign-card">
+                <h3>Regulated Industries</h3>
+                <p>Financial services, legal, and critical infrastructure — platforms designed for compliance, auditability, and operational security.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ps ps-marquee">
+    <span class="ps-lab">Technology Partners</span>
+    <div class="marquee-wrap"><div class="marquee-track"></div></div>
+  </div>
+  <div class="ctab"><h2>Ready to discuss<br>your sector requirements?</h2><p>Our industry specialists will recommend the right approach for your environment.</p><button class="btn bp" onclick="show('contact')">Talk to a Specialist</button></div>
+  <div id="ft-ind"></div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     HUMMINGBIRD
+═══════════════════════════════════════════════ -->
+<div id="page-hummingbird" class="page">
+  <div class="sh sh-accent-gr sh-hummingbird">
+    <div class="sh-hb-grid">
+      <div>
+        <span class="ey ey-accent-gr">Platform</span>
+        <img class="hb-logo-hero" src="assets/hummingbird/logo-lockup.svg" alt="Hummingbird">
+        <p>Vendor-neutral monitoring and automation for AV, IoT and IT — fully managed by experts. Real-time visibility across your estate from a single secure dashboard.</p>
+        <div class="br" style="margin-top:28px">
+          <button class="btn bp" onclick="show('contact')">Book a Demo</button>
+          <button class="btn bw" onclick="show('case-studies')">See it in action &rarr;</button>
+        </div>
+      </div>
+      <img class="hb-illustration hb-mascot" src="assets/hummingbird/mascot.png" alt="Hummingbird mascot">
+    </div>
+  </div>
+  <div class="sec sec-accent-gr sec-hb-impact sec-band-fixed">
+    <div class="g2 hb-impact-row">
+      <div>
+        <div class="sec-hb-head sec-hb-head-sm hb-impact-head">
+          <img class="hb-mark" src="assets/hummingbird/mark-teal.svg" alt="">
+          <div class="hb-impact-copy">
+            <span class="ey ey-accent-gr">Proven Business Impact</span>
+            <h2 class="st">The numbers<br>speak clearly.</h2>
+            <div class="metric-grid metric-grid-minimal">
+              <div class="metric-cell"><div class="metric-val">60%</div><div class="metric-lbl">Fewer manual tickets</div></div>
+              <div class="metric-cell"><div class="metric-val">30%</div><div class="metric-lbl">Fewer on-site interventions</div></div>
+              <div class="metric-cell"><div class="metric-val">8 min</div><div class="metric-lbl">Avg. time-to-detection</div></div>
+              <div class="metric-cell"><div class="metric-val">98.5%</div><div class="metric-lbl">Estate uptime delivered</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hbd">
+        <div class="hbd-h">
+          <div class="hbd-brand">
+            <img class="hb-logo-lockup" src="assets/hummingbird/logo-lockup.svg" alt="Hummingbird">
+          </div>
+          <span class="lb"><span class="ld"></span>Live</span>
+        </div>
+        <div class="hbr">
+          <div class="hbri"><span class="hbri-n">Infineon Campeon — Board A</span><span class="hs ok">Healthy</span></div>
+          <div class="hbri"><span class="hbri-n">Vattenfall Stockholm HQ</span><span class="hs ok">Healthy</span></div>
+          <div class="hbri"><span class="hbri-n">Retail Network — Node 47</span><span class="hs wa">Alert</span></div>
+          <div class="hbri"><span class="hbri-n">Porsche Stuttgart — Studio</span><span class="hs ok">Healthy</span></div>
+          <div class="hbri"><span class="hbri-n">DOOH Frankfurt — Plaza</span><span class="hs fx">Resolving</span></div>
+          <div class="hbri"><span class="hbri-n">Valtori Helsinki — Secure</span><span class="hs ok">Healthy</span></div>
+        </div>
+        <div class="hbf"><span class="hbu">Estate uptime: <strong>98.5%</strong></span><span style="font-size:9px;color:rgba(0,0,0,0.25)">Updated 8s ago</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="sec sec-accent-gr sec-hb-pillars sec-band-fixed">
+    <div class="pillars">
+      <div class="pillar"><div class="ci ci-pu hb-pillar-icon"><svg class="ico"><use href="assets/icons.svg#i-monitor"/></svg></div><div class="hb-pillar-heading"><div class="pnum">01</div><h3>Intelligent Monitoring</h3></div><p>Continuous health data from every connected device — AV, IT, signage, UCC — across every location. Real-time, always-on.</p></div>
+      <div class="pillar"><div class="ci ci-pu hb-pillar-icon"><svg class="ico"><use href="assets/icons.svg#i-bolt"/></svg></div><div class="hb-pillar-heading"><div class="pnum">02</div><h3>Proactive Support</h3></div><p>Automated alerts fire before users notice. Our team triages and resolves — 45% of issues closed remotely without any on-site visit.</p></div>
+      <div class="pillar"><div class="ci ci-pu hb-pillar-icon"><svg class="ico"><use href="assets/icons.svg#i-chart"/></svg></div><div class="hb-pillar-heading"><div class="pnum">03</div><h3>Smarter Decisions</h3></div><p>Usage data, lifecycle insights, and SLA reporting — the intelligence to plan ahead rather than react. Fewer surprises, better budgets.</p></div>
+    </div>
+  </div>
+  <div class="sec sec-accent-pu">
+    <div class="sec-hb-head sec-hb-head-plain">
+      <div><span class="ey ey-accent-pu">How It Works</span><h2 class="st">Monitor. Alert. Resolve.</h2></div>
+    </div>
+    <div class="g3" style="margin-top:36px">
+      <div class="card"><div class="ci ci-bl hb-step-icon"><svg class="ico"><use href="assets/icons.svg#i-monitor"/></svg></div><div class="hb-step-num">01</div><div class="hb-step-bar hb-step-bar-gr"></div><h3>Monitor</h3><p>Every device across your estate connected and reporting health data in real time — AV, displays, media players, UCC endpoints.</p></div>
+      <div class="card"><div class="ci ci-or hb-step-icon"><svg class="ico"><use href="assets/icons.svg#i-bolt"/></svg></div><div class="hb-step-num">02</div><div class="hb-step-bar hb-step-bar-gr"></div><h3>Alert</h3><p>When something fails — or is about to — Hummingbird alerts our team automatically. Average time from failure to detection: 8 minutes. The old way: 4 hours.</p></div>
+      <div class="card"><div class="ci ci-pu hb-step-icon"><svg class="ico"><use href="assets/icons.svg#i-check"/></svg></div><div class="hb-step-num">03</div><div class="hb-step-bar hb-step-bar-gr"></div><h3>Resolve</h3><p>45% of issues resolved remotely — no dispatch needed. Everything tracked, coordinated, and closed through Hummingbird with full audit trail.</p></div>
+    </div>
+  </div>
+  <div class="sh sh-accent-or sh-hb-usecases-hero sec-band-fixed">
+    <span class="ey ey-accent-or">Use Cases</span>
+    <h1>Where Hummingbird<br><span class="acc">works best.</span></h1>
+    <p>Real-time monitoring across corporate, retail, and DOOH estates — select a sector to explore how Hummingbird delivers uptime at scale.</p>
+  </div>
+
+  <div class="sec sec-accent-or sec-hb-usecases-deck sec-band-fixed">
+    <div class="cs-deck-wrap hb-deck-wrap">
+      <p class="cs-deck-hint">Pick a sector to explore</p>
+      <div class="cs-client-row hb-usecase-row" id="hb-deck">
+        <div class="cs-logo-card hb-usecase-card active" id="hb-logo-corp" onclick="openHbUseCase('corp')">
+          <div class="cs-logo-inner">
+            <div class="cs-logo-mark cs-mark-gr">COR</div>
+            <div class="cs-logo-tag">Corporate</div>
+            <div class="cs-logo-name">Meeting Rooms &amp; UCC</div>
+            <div class="cs-logo-stat">Teams, Zoom, Poly, Cisco</div>
+          </div>
+          <div class="cs-logo-arrow">&#8594;</div>
+        </div>
+        <div class="cs-logo-card hb-usecase-card" id="hb-logo-retail" onclick="openHbUseCase('retail')">
+          <div class="cs-logo-inner">
+            <div class="cs-logo-mark cs-mark-or">RET</div>
+            <div class="cs-logo-tag">Retail</div>
+            <div class="cs-logo-name">Menu Boards &amp; Signage</div>
+            <div class="cs-logo-stat">QSR displays, kiosks, POS</div>
+          </div>
+          <div class="cs-logo-arrow">&#8594;</div>
+        </div>
+        <div class="cs-logo-card hb-usecase-card" id="hb-logo-dooh" onclick="openHbUseCase('dooh')">
+          <div class="cs-logo-inner">
+            <div class="cs-logo-mark cs-mark-bl">DOH</div>
+            <div class="cs-logo-tag">Digital Out-of-Home</div>
+            <div class="cs-logo-name">Outdoor &amp; Infrastructure</div>
+            <div class="cs-logo-stat">Media players, switches, CMS</div>
+          </div>
+          <div class="cs-logo-arrow">&#8594;</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="hb-usecase-panels">
+    <div class="hb-usecase-panel active" id="hb-panel-corp">
+      <div class="sec sec-hb-usecases-detail">
+        <div class="hb-usecase-grid">
+          <div class="uc"><h4>Meeting Rooms</h4><p>Microsoft Teams, Zoom, and AV room devices — Poly, Cisco, Logitech. Health monitoring, remote reboot, usage analytics.</p></div>
+          <div class="uc"><h4>Boardrooms &amp; Specialist</h4><p>DSPs, switchers, control systems — monitored and managed as a single integrated environment.</p></div>
+          <div class="uc"><h4>Corporate Communications</h4><p>Screens, CMS, wayfinding — ensuring your internal communications infrastructure never lets your people down.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="hb-usecase-panel" id="hb-panel-retail">
+      <div class="sec sec-hb-usecases-detail">
+        <div class="hb-usecase-grid">
+          <div class="uc"><h4>Menu Boards</h4><p>Visibility and health status of QSR displays and CMS — content compliance, dayparting, and uptime across every location.</p></div>
+          <div class="uc"><h4>Digital Touchpoints</h4><p>LED displays, interactive kiosks, and in-store signage — monitored in real time with automated failure detection.</p></div>
+          <div class="uc"><h4>POS Peripherals</h4><p>Real-time support for terminals, scanners, and connected peripherals in the Hummingbird monitoring estate.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="hb-usecase-panel" id="hb-panel-dooh">
+      <div class="sec sec-hb-usecases-detail">
+        <div class="hb-usecase-grid">
+          <div class="uc"><h4>Outdoor &amp; High-Brightness</h4><p>Weatherproof displays and playback uptime — monitoring for the operational demands of outdoor digital environments.</p></div>
+          <div class="uc"><h4>Mall &amp; Retail Signage</h4><p>In-window and shopping centre screen health, CMS syncing, and compliance across complex multi-zone networks.</p></div>
+          <div class="uc"><h4>Infrastructure</h4><p>Media players, switches, network hardware — the full DOOH infrastructure stack under a single monitoring view.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="sec sec-accent-bl sec-hb-capabilities sec-band-fixed sec-band-bl">
+    <div class="sec-hb-head sec-hb-head-plain">
+      <div><span class="ey ey-accent-bl">Capabilities</span><h2 class="st">Everything in<br>one platform.</h2></div>
+    </div>
+    <div class="g4 hb-capabilities-grid" style="margin-top:36px">
+      <div class="card dk"><div class="ci ci-bl"><svg class="ico"><use href="assets/icons.svg#i-monitor"/></svg></div><h3>Real-Time Visibility</h3><p>Device status, performance, usage — every location, every device, every moment.</p></div>
+      <div class="card dk"><div class="ci ci-bl"><svg class="ico"><use href="assets/icons.svg#i-bolt"/></svg></div><h3>Actionable Alerts</h3><p>Intelligent alerting before problems disrupt your business. Routed with full context.</p></div>
+      <div class="card dk"><div class="ci ci-bl"><svg class="ico"><use href="assets/icons.svg#i-laptop"/></svg></div><h3>Remote Management</h3><p>Reboot, reconfigure, and resolve remotely. 45% of issues closed without on-site visit.</p></div>
+      <div class="card dk"><div class="ci ci-bl"><svg class="ico"><use href="assets/icons.svg#i-chart"/></svg></div><h3>Dashboards &amp; Reports</h3><p>Monthly SLA reports, uptime metrics, incident analytics delivered automatically.</p></div>
+      <div class="card dk"><div class="ci ci-bl"><svg class="ico"><use href="assets/icons.svg#i-link"/></svg></div><h3>Asset Management</h3><p>Full device inventory — firmware, warranty, location. Proactive lifecycle planning.</p></div>
+      <div class="card dk"><div class="ci ci-bl"><svg class="ico"><use href="assets/icons.svg#i-globe"/></svg></div><h3>Vendor-Agnostic</h3><p>Cisco, Samsung, Q-SYS, Crestron, Microsoft — one platform, any estate, any manufacturer.</p></div>
+      <div class="card dk"><div class="ci ci-bl"><svg class="ico"><use href="assets/icons.svg#i-lock"/></svg></div><h3>IT Governance</h3><p>Detect issues early, track firmware versions, maintain compliance across your estate.</p></div>
+      <div class="card dk"><div class="ci ci-bl"><svg class="ico"><use href="assets/icons.svg#i-trend"/></svg></div><h3>Scalable</h3><p>Deploy across 1 location or 1,000+. Grows with your estate without additional complexity.</p></div>
+    </div>
+  </div>
+  <div class="ctab"><img class="ctab-hb-logo" src="assets/hummingbird/logo-wordmark-white.svg" alt="Hummingbird"><h2>See Hummingbird<br>in your estate.</h2><p>Book a live demo — we'll show you exactly what it looks like for your environment.</p><div class="br" style="justify-content:center"><button class="btn bp" onclick="show('contact')">Book a Demo</button><button class="btn bw" onclick="show('case-studies')">Read a case study</button></div></div>
+  <div id="ft-hb"></div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     CASE STUDIES (CAROUSEL)
+═══════════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════════
+     CASE STUDIES — Logo grid + expandable detail
+═══════════════════════════════════════════════ -->
+<div id="page-case-studies" class="page">
+  <div class="sh sh-accent-or sh-case-studies-hero sec-band-fixed">
+    <span class="ey ey-accent-or">Case Studies</span>
+    <h1><span class="acc-te">Proof,</span><br><span class="acc-wh">not promises.</span></h1>
+    <p>Real deployments, real outcomes — for some of Europe's most demanding enterprise clients. Select a client to read the full story.</p>
+  </div>
+
+  <!-- CLIENT CARDS -->
+  <div class="sec sec-accent-or sec-case-studies-clients sec-band-fixed">
+    <div class="cs-deck-wrap">
+      <p class="cs-deck-hint">Pick a client to read their story</p>
+      <div class="cs-client-row" id="cs-deck">
+
+      <!-- INFINEON -->
+      <div class="cs-logo-card active" id="logo-infineon" onclick="openCase('infineon')">
+        <div class="cs-logo-inner">
+          <div class="cs-logo-mark cs-mark-gr">INF</div>
+          <div class="cs-logo-tag">UCC &amp; Managed Services</div>
+          <div class="cs-logo-name">Infineon Technologies</div>
+          <div class="cs-logo-stat">&euro;12M renewed 2026</div>
+        </div>
+        <div class="cs-logo-arrow">&#8594;</div>
+      </div>
+
+      <!-- VATTENFALL -->
+      <div class="cs-logo-card" id="logo-vattenfall" onclick="openCase('vattenfall')">
+        <div class="cs-logo-inner">
+          <div class="cs-logo-mark cs-mark-bl">VAT</div>
+          <div class="cs-logo-tag">Enterprise AV Framework</div>
+          <div class="cs-logo-name">Vattenfall</div>
+          <div class="cs-logo-stat">2,000 spaces &middot; 14 years</div>
+        </div>
+        <div class="cs-logo-arrow">&#8594;</div>
+      </div>
+
+      <!-- PORSCHE / VW -->
+      <div class="cs-logo-card" id="logo-porsche" onclick="openCase('porsche')">
+        <div class="cs-logo-inner">
+          <div class="cs-logo-mark cs-mark-or">P/VW</div>
+          <div class="cs-logo-tag">Embedded Advisory</div>
+          <div class="cs-logo-name">Porsche &amp; Volkswagen</div>
+          <div class="cs-logo-stat">&euro;600k+ annual value</div>
+        </div>
+        <div class="cs-logo-arrow">&#8594;</div>
+      </div>
+
+      <!-- VALTORI -->
+      <div class="cs-logo-card" id="logo-valtori" onclick="openCase('valtori')">
+        <div class="cs-logo-inner">
+          <div class="cs-logo-mark cs-mark-te">FIN</div>
+          <div class="cs-logo-tag">Sovereign UCC Deployment</div>
+          <div class="cs-logo-name">Valtori</div>
+          <div class="cs-logo-stat">Finnish Government ICT</div>
+        </div>
+        <div class="cs-logo-arrow">&#8594;</div>
+      </div>
+
+    </div>
+    </div>
+  </div>
+
+  <!-- CASE STUDY PANELS -->
+  <div id="cs-panels">
+
+    <!-- ─── INFINEON ─────────────────────────────── -->
+    <div class="cs-panel cs-panel-infineon active" id="cs-infineon">
+      <div class="cs-panel-header cs-header-gr">
+        <div class="cs-panel-meta">
+          <span class="cs-panel-client">Infineon Technologies</span>
+          <span class="cs-panel-meta-note">Semiconductor &middot; 20+ Countries &middot; 57,000 Employees</span>
+        </div>
+        <h2 class="cs-panel-title">UCC &amp; Managed Services</h2>
+        <p class="cs-panel-lead">How a Global Semiconductor Corporation Unified UCC Across 20 Countries.</p>
+        <p class="cs-panel-sub">Over ten years, MVC Videra evolved from first point of contact for voice services to Infineon's strategic UCC partner — responsible for the full collaboration stack across more than 20 countries. The result: a renewed partnership valued at &euro;12 million.</p>
+      </div>
+
+      <div class="cs-panel-body">
+        <div class="cs-two-col">
+          <div>
+            <h3 class="cs-section-title">The Challenge</h3>
+            <p class="cs-body">Coordinating 57,000 employees across more than 20 countries makes one thing clear: communications infrastructure is not a support function — it is a business-critical system. For Infineon Technologies, any failure in voice, video or unified communications has direct consequences for engineering coordination, customer operations and executive decision-making.</p>
+            <p class="cs-body" style="margin-top:14px">The acquisition of Cypress Semiconductor added further complexity: additional sites, parallel platforms, and fragmented vendor relationships that needed consolidating under a single accountable partner.</p>
+
+            <h3 class="cs-section-title" style="margin-top:32px">The Solution</h3>
+            <p class="cs-body">Infineon appointed MVC Videra as its primary UCC managed service partner — one accountable party for the entire stack. Voice infrastructure, Webex licence operations, Cisco room systems and contact centre technology are all managed under a single framework.</p>
+            <p class="cs-body" style="margin-top:14px">The next five years centre on a platform transition. Infineon has committed to Microsoft Teams as its long-term collaboration standard, with MVC Videra leading the migration of 340 Cisco Room Kit endpoints to MTR — sequenced to avoid disruption to live operations.</p>
+
+            <h3 class="cs-section-title" style="margin-top:32px">The Implementation</h3>
+            <p class="cs-body">The partnership was not defined by a single large contract, but by ten years of demonstrable delivery quality. It began with voice and calling services, expanded progressively into video conferencing, room system management, and UCC advisory — and now encompasses Webex licence operations and contact centre technology. Each extension followed directly from what had already been proven.</p>
+            <p class="cs-body" style="margin-top:14px">200 rooms were deployed in 2025; 340 more follow in Q4 2026. MVC Videra manages Cisco coordination, staging, configuration, and end-user transition — site by site, within live engineering operations.</p>
+          </div>
+          <div>
+            <div class="cs-metrics-stack">
+              <div class="cs-metric-big">&euro;12<span>M</span></div>
+              <div class="cs-metric-label">Contract renewed January 2026</div>
+              <div class="cs-metric-divider"></div>
+              <div class="cs-metric-big">340</div>
+              <div class="cs-metric-label">Rooms migrating to MTR — Q4 2026</div>
+              <div class="cs-metric-divider"></div>
+              <div class="cs-metric-big">20<span>+</span></div>
+              <div class="cs-metric-label">Countries in managed scope</div>
+              <div class="cs-metric-divider"></div>
+              <div class="cs-metric-big">10<span> yrs</span></div>
+              <div class="cs-metric-label">Partnership duration</div>
+            </div>
+
+            <div class="cs-tech-block">
+              <div class="cs-tech-title">Technologies Deployed</div>
+              <div class="cs-tech-list">
+                <span>Webex Licence Operations</span>
+                <span>Microsoft Teams Rooms</span>
+                <span>Cisco Video Collaboration</span>
+                <span>Enterprise Voice &amp; Calling</span>
+                <span>Contact Centre Technology</span>
+              </div>
+            </div>
+
+            <div class="cs-approach">
+              <div class="cs-approach-title">Delivery Approach</div>
+              <div class="cs-approach-item"><span><svg class="chk"><use href="assets/icons.svg#i-check"/></svg></span>Phased scope expansion — trust built through delivery</div>
+              <div class="cs-approach-item"><span><svg class="chk"><use href="assets/icons.svg#i-check"/></svg></span>Vendor-neutral — Cisco and Microsoft managed equally</div>
+              <div class="cs-approach-item"><span><svg class="chk"><use href="assets/icons.svg#i-check"/></svg></span>Zero-disruption live-environment rollout</div>
+              <div class="cs-approach-item"><span><svg class="chk"><use href="assets/icons.svg#i-check"/></svg></span>Strategic advisory — roadmap, vendor management, IT architecture</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cs-quote-block cs-quote-gr">
+          <div class="cs-quote-text">"In January 2026, Infineon Technologies renewed MVC Videra&rsquo;s mandate for a further five years — contract value: &euro;12 million. No corporation of this scale makes that decision lightly. It follows from ten years of consistent delivery across voice, video, Webex, and Cisco Rooms."</div>
+          <div class="cs-quote-attr">MVC Videra — January 2026</div>
+        </div>
+
+        <div style="margin-top:32px"><button class="btn bp" onclick="show('contact')">Discuss a similar project</button></div>
+      </div>
+    </div>
+
+    <!-- ─── VATTENFALL ────────────────────────────── -->
+    <div class="cs-panel cs-panel-vattenfall" id="cs-vattenfall">
+      <div class="cs-panel-header cs-header-bl">
+        <div class="cs-panel-meta">
+          <span class="cs-panel-client">Vattenfall</span>
+          <span class="cs-panel-meta-note">Energy &middot; 8 Countries &middot; 21,000 Employees</span>
+        </div>
+        <h2 class="cs-panel-title">Enterprise AV Framework</h2>
+        <p class="cs-panel-lead">How Vattenfall Unified Its Workplace Technology Estate Across Europe.</p>
+        <p class="cs-panel-sub">Over 14 years and multiple renewed framework agreements, MVC Videra has designed, delivered and managed Vattenfall's workplace technology estate across Europe — spanning 8 countries and more than 2,000 spaces.</p>
+      </div>
+
+      <div class="cs-panel-body">
+        <div class="cs-two-col">
+          <div>
+            <h3 class="cs-section-title">The Challenge</h3>
+            <p class="cs-body">In the energy sector, continuity is an operational necessity. Vattenfall is one of Europe's largest energy corporations with 21,000 employees and needed standardised solutions that could be rolled out to all of their sites.</p>
+            <p class="cs-body" style="margin-top:14px">The starting point: fragmented suppliers, inconsistent room standards, and service quality that varied by region. What was needed was a supplier capable of supporting an entire European collaboration landscape at pace.</p>
+
+            <div class="cs-problem-grid">
+              <div class="cs-problem"><strong>Standards</strong><br>Lacked consistency across sites and regions</div>
+              <div class="cs-problem"><strong>Service Quality</strong><br>Control and quality varied significantly by region</div>
+              <div class="cs-problem"><strong>Supplier Pool</strong><br>Fragmented across multiple vendors and geographies</div>
+            </div>
+
+            <h3 class="cs-section-title" style="margin-top:32px">The Solution</h3>
+            <p class="cs-body">Vattenfall appointed MVC Videra as its single European workplace technology partner under a framework covering design, procurement, installation and ongoing Managed Services across 8 countries and approximately 2,000 spaces.</p>
+            <p class="cs-body" style="margin-top:14px">Every space was individually scoped and fitted with best-in-class hardware to deliver a consistent, high-quality collaboration experience. Solutions included Microsoft Teams Rooms, Pexip infrastructure, Grassfish digital signage and AV.</p>
+          </div>
+          <div>
+            <div class="cs-metrics-stack">
+              <div class="cs-metric-big">2,000</div>
+              <div class="cs-metric-label">Rooms deployed</div>
+              <div class="cs-metric-divider"></div>
+              <div class="cs-metric-big">14<span> yrs</span></div>
+              <div class="cs-metric-label">Partnership — multiple renewals</div>
+              <div class="cs-metric-divider"></div>
+              <div class="cs-metric-big">8</div>
+              <div class="cs-metric-label">Countries delivered</div>
+              <div class="cs-metric-divider"></div>
+              <div class="cs-metric-big">250</div>
+              <div class="cs-metric-label">Signage systems deployed</div>
+            </div>
+
+            <div class="cs-tech-block">
+              <div class="cs-tech-title">Technologies Deployed</div>
+              <div class="cs-tech-list">
+                <span>Microsoft Teams Rooms</span>
+                <span>HP Poly</span>
+                <span>Logitech</span>
+                <span>Crestron</span>
+                <span>Extron</span>
+                <span>LG &amp; Samsung</span>
+                <span>Barco</span>
+                <span>Shure</span>
+                <span>Pexip</span>
+                <span>Grassfish</span>
+              </div>
+            </div>
+
+            <div class="cs-approach">
+              <div class="cs-approach-title">Delivery Approach</div>
+              <div class="cs-approach-item"><span><svg class="chk"><use href="assets/icons.svg#i-check"/></svg></span>Single European workplace technology partner</div>
+              <div class="cs-approach-item"><span><svg class="chk"><use href="assets/icons.svg#i-check"/></svg></span>Framework agreement — call off projects without re-procurement</div>
+              <div class="cs-approach-item"><span><svg class="chk"><use href="assets/icons.svg#i-check"/></svg></span>Design, procurement, installation and managed services</div>
+              <div class="cs-approach-item"><span><svg class="chk"><use href="assets/icons.svg#i-check"/></svg></span>Consistent standards across all 8 countries</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cs-quote-block cs-quote-bl">
+          <div class="cs-quote-text">"MVC Videra has successfully delivered major projects for Vattenfall with outstanding quality, exceptional reliability, and impressive cost efficiency. Through their ability to combine professional execution with on-time delivery and competitive pricing, they have proven themselves a highly trustworthy partner at every stage of our projects."</div>
+          <div class="cs-quote-attr">Vattenfall — April 2026</div>
+        </div>
+
+        <div style="margin-top:32px"><button class="btn bp" onclick="show('contact')">Discuss a similar project</button></div>
+      </div>
+    </div>
+
+    <!-- ─── PORSCHE / VW ──────────────────────────── -->
+    <div class="cs-panel cs-panel-porsche" id="cs-porsche">
+      <div class="cs-panel-header cs-header-or">
+        <div class="cs-panel-meta">
+          <span class="cs-panel-client">Porsche &amp; Volkswagen</span>
+          <span class="cs-panel-meta-note">Automotive &middot; 684,000 Employees &middot; 150+ Countries</span>
+        </div>
+        <h2 class="cs-panel-title">Embedded Advisory</h2>
+        <p class="cs-panel-lead">How MVC Videra Became an Integral Part of the Digital Workplace Teams at VW and Porsche.</p>
+        <p class="cs-panel-sub">MVC Videra operates on site in Wolfsburg and Stuttgart with its own personnel — not as a supplier, but as an integrated part of the internal Digital Workplace teams. Annual engagement value exceeds &euro;600,000.</p>
+      </div>
+
+      <div class="cs-panel-body">
+        <div class="cs-two-col">
+          <div>
+            <h3 class="cs-section-title">The Challenge</h3>
+            <p class="cs-body">In the automotive industry, product decisions are not made in meetings — they are prepared between meetings. In alignment sessions spanning time zones, in engineering conferences between Wolfsburg and Shanghai, in board briefings where technology must simply work without anyone thinking about it.</p>
+            <p class="cs-body" style="margin-top:14px">Volkswagen AG and Porsche AG are both in the midst of a fundamental transformation: electrification, software-defined vehicles, new working models. Standard vendor relationships were insufficient. Both organisations needed partners embedded within their teams — thinking and working as internal stakeholders, not as external consultants.</p>
+
+            <h3 class="cs-section-title" style="margin-top:32px">The Solution</h3>
+            <p class="cs-body">At Volkswagen AG and Porsche AG, MVC Videra is not an external service provider in the conventional sense. Its own personnel work on site, integrated directly into the client's Digital Workplace teams in Wolfsburg and Stuttgart — attending planning sessions, contributing to technology strategy, and leading design work for collaboration environments.</p>
+            <p class="cs-body" style="margin-top:14px">At Porsche AG, the team helps shape technology decisions that affect tens of thousands of employees worldwide. At Volkswagen AG, the advisory work feeds into the overarching IT and infrastructure strategy for video conferencing and workplace technology.</p>
+
+            <h3 class="cs-section-title" style="margin-top:32px">The Implementation</h3>
+            <p class="cs-body">The collaboration began as an advisory mandate and grew organically — because each delivery raised the next question. MVC Videra's combination of technical credibility and commercial pragmatism led to a gradual expansion of scope: first advisory, then solution design, then dedicated on-site personnel, then strategic guidance at group level.</p>
+            <p class="cs-body" style="margin-top:14px">The most telling indicator of the quality of this partnership is its own trajectory: year after year, both companies have chosen to deepen the collaboration rather than put it to tender.</p>
+          </div>
+          <div>
+            <div class="cs-metrics-stack cs-metrics-accent-or">
+              <div class="cs-metric-big">&euro;600k<span>+</span></div>
+              <div class="cs-metric-label">Annual engagement value</div>
+              <div class="cs-metric-divider"></div>
+              <div class="cs-metric-big">2</div>
+              <div class="cs-metric-label">Embedded teams — Wolfsburg &amp; Stuttgart</div>
+              <div class="cs-metric-divider"></div>
+              <div class="cs-metric-big">684k</div>
+              <div class="cs-metric-label">VW Group employees</div>
+              <div class="cs-metric-divider"></div>
+              <div class="cs-metric-big">12</div>
+              <div class="cs-metric-label">Brands in the Volkswagen Group</div>
+            </div>
+
+            <div class="cs-tech-block">
+              <div class="cs-tech-title">Technologies &amp; Services</div>
+              <div class="cs-tech-list">
+                <span>AV &amp; Collaboration Design</span>
+                <span>Video &amp; UC Strategy</span>
+                <span>Digital Workplace Integration</span>
+                <span>Voice Infrastructure Advisory</span>
+                <span>Managed Service Foundations</span>
+              </div>
+            </div>
+
+            <div class="cs-approach">
+              <div class="cs-approach-title">Delivery Approach</div>
+              <div class="cs-approach-item"><span><svg class="chk"><use href="assets/icons.svg#i-check"/></svg></span>Embedded model — on-site personnel, not external consultants</div>
+              <div class="cs-approach-item"><span><svg class="chk"><use href="assets/icons.svg#i-check"/></svg></span>Trust-based — organic growth through demonstrated impact</div>
+              <div class="cs-approach-item"><span><svg class="chk"><use href="assets/icons.svg#i-check"/></svg></span>Advisory as equals — strategic input at executive level</div>
+              <div class="cs-approach-item"><span><svg class="chk"><use href="assets/icons.svg#i-check"/></svg></span>Dual-site — parallel presence in Wolfsburg and Stuttgart</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cs-quote-block cs-quote-or">
+          <div class="cs-quote-text">"Through MVC Videra's embedded model, Porsche AG and Volkswagen AG gain specialist access to AV and UCC expertise — without the cost and inertia of in-house permanent hires. The advisory work shapes technology decisions at the strategic level: roadmaps, platform choices, room standards across multiple sites and brands."</div>
+          <div class="cs-quote-attr">MVC Videra — 2026</div>
+        </div>
+
+        <div style="margin-top:32px"><button class="btn bp" onclick="show('contact')">Discuss a similar project</button></div>
+      </div>
+    </div>
+
+    <!-- ─── VALTORI ───────────────────────────────── -->
+    <div class="cs-panel cs-panel-valtori" id="cs-valtori">
+      <div class="cs-panel-header cs-header-te">
+        <div class="cs-panel-meta">
+          <span class="cs-panel-client">Valtori</span>
+          <span class="cs-panel-meta-note">Government ICT &middot; Finland &middot; Public Administration</span>
+        </div>
+        <h2 class="cs-panel-title">Sovereign UCC Deployment</h2>
+        <p class="cs-panel-lead">Sovereign UCC Deployment for Finnish Government ICT.</p>
+        <p class="cs-panel-sub">Valtori is Finland's central government ICT service provider — delivering shared ICT services to Finnish ministries and agencies. MVC Videra delivered a sovereign UCC deployment meeting the highest national security and data residency standards.</p>
+      </div>
+
+      <div class="cs-panel-body">
+        <div class="cs-two-col">
+          <div>
+            <h3 class="cs-section-title">The Challenge</h3>
+            <p class="cs-body">Valtori is responsible for the ICT infrastructure that underpins Finnish public administration. Managing secure communications for government ministries and agencies requires a managed service partner who understands sovereign deployment requirements: data residency, security hardening, air-gapped architecture, and national compliance standards.</p>
+            <p class="cs-body" style="margin-top:14px">Standard commercial UCC platforms — designed for enterprise, not government — did not meet the security and data governance requirements. The solution had to be built from the ground up to meet government-grade specifications.</p>
+
+            <h3 class="cs-section-title" style="margin-top:32px">The Solution</h3>
+            <p class="cs-body">MVC Videra delivered a sovereign UCC deployment for Valtori — supporting secure communications infrastructure for Finnish public administration. The solution met national data residency requirements, security hardening standards, and the specific compliance demands of government ICT operations.</p>
+            <p class="cs-body" style="margin-top:14px">The deployment was delivered through MVC Videra's specialist sovereign platforms practice, combining deep UCC expertise with an understanding of public sector governance, procurement, and compliance frameworks.</p>
+
+            <h3 class="cs-section-title" style="margin-top:32px">The Outcome</h3>
+            <p class="cs-body">Secure communications infrastructure deployed to Finnish government standards. Data residency requirements fully met. Air-gapped architecture capability demonstrated. Ongoing managed support delivered under sovereign infrastructure requirements — ensuring the platform continues to meet the evolving security standards of Finnish public administration.</p>
+          </div>
+          <div>
+            <div class="cs-metrics-stack cs-metrics-accent-te">
+              <div class="cs-metric-big" style="font-size:36px;letter-spacing:-1px">&#127467;&#127470;</div>
+              <div class="cs-metric-label">Finnish Government ICT Centre</div>
+              <div class="cs-metric-divider"></div>
+              <div class="cs-metric-big">100<span>%</span></div>
+              <div class="cs-metric-label">Data residency compliance</div>
+              <div class="cs-metric-divider"></div>
+              <div class="cs-metric-big" style="font-size:22px;line-height:1.4">Air-<br>gapped</div>
+              <div class="cs-metric-label">Architecture delivery capability</div>
+              <div class="cs-metric-divider"></div>
+              <div class="cs-metric-big">Gov<span>+</span></div>
+              <div class="cs-metric-label">Security classification met</div>
+            </div>
+
+            <div class="cs-tech-block">
+              <div class="cs-tech-title">Sovereign Capabilities</div>
+              <div class="cs-tech-list">
+                <span>Data Residency Architecture</span>
+                <span>Air-gapped UCC Deployment</span>
+                <span>Security Hardening</span>
+                <span>Government Compliance</span>
+                <span>Sovereign Managed Support</span>
+              </div>
+            </div>
+
+            <div class="cs-approach">
+              <div class="cs-approach-title">Why Sovereign Matters</div>
+              <div class="cs-approach-item"><span><svg class="chk"><use href="assets/icons.svg#i-check"/></svg></span>National data residency — data stays within Finnish borders</div>
+              <div class="cs-approach-item"><span><svg class="chk"><use href="assets/icons.svg#i-check"/></svg></span>Security hardening to government-grade specification</div>
+              <div class="cs-approach-item"><span><svg class="chk"><use href="assets/icons.svg#i-check"/></svg></span>Air-gapped architecture where required</div>
+              <div class="cs-approach-item"><span><svg class="chk"><use href="assets/icons.svg#i-check"/></svg></span>Ongoing support under sovereign infrastructure requirements</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cs-quote-block cs-quote-te">
+          <div class="cs-quote-text">"MVC Videra's sovereign deployment capability gave us confidence that our communications infrastructure met every national security and data residency requirement — without compromise."</div>
+          <div class="cs-quote-attr">Valtori — Finnish Government ICT Centre</div>
+        </div>
+
+        <div style="margin-top:32px"><button class="btn bp" onclick="show('contact')">Discuss sovereign requirements</button></div>
+      </div>
+    </div>
+
+  </div><!-- /cs-panels -->
+
+  <div class="ctab"><h2>Want results like these<br>for your estate?</h2><p>Let's talk about what we can deliver for your organisation.</p><button class="btn bp" onclick="show('contact')">Book a Discovery Call</button></div>
+  <div id="ft-cs"></div>
+</div>
+
+<div id="page-simulator" class="page">
+  <div id="root"></div>
+  <div id="ft-sim"></div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     ABOUT
+═══════════════════════════════════════════════ -->
+<div id="page-about" class="page">
+  <div class="sh sh-accent-pk">
+    <span class="ey ey-accent-pu">About Us</span>
+    <h1>Technology people.<br><span class="acc">Service first.</span></h1>
+    <p>MVC Videra brings together technology, people, and services to power AV and digital signage at scale — across Europe and beyond.</p>
+  </div>
+  <div class="sec sec-accent-pu sec-about-mission sec-band-fixed">
+    <div class="about-mission-values-row">
+      <div class="about-mission-block">
+        <span class="ey ey-accent-pu">Our Mission</span>
+        <h2 class="st">A service company dedicated to providing peace of mind.</h2>
+        <p class="about-mission-p">From planning through to managing global collaboration flow — we take responsibility for the technology so our clients can focus on their business.</p>
+        <p class="about-mission-p">With a 30-year legacy specialising in AV, video conferencing, and managed technology services, we bring vendor-neutral expertise, certified engineers, and a service-first culture to every engagement.</p>
+      </div>
+      <div class="about-values-block">
+        <div class="values-flow-grid">
+          <div class="card about-value-card">
+            <h3>Service Excellence</h3>
+            <p>ISO 9001 certified quality management. We hold ourselves to the highest standards.</p>
+          </div>
+          <div class="card about-value-card">
+            <h3>Sustainability</h3>
+            <p>Reducing CO&#8322; through digital meetings, responsible procurement, and efficient operations.</p>
+          </div>
+          <div class="card about-value-card">
+            <h3>Innovation</h3>
+            <p>Staying at the forefront of AV, UCC, and managed service technology — for our clients' benefit.</p>
+          </div>
+          <div class="card about-value-card">
+            <h3>Trust</h3>
+            <p>Long-term relationships built through consistent delivery, transparency, and accountability.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="sec sec-accent-bl">
+    <span class="ey ey-accent-bl">What Sets Us Apart</span><h2 class="st">The dedicated service company.</h2>
+    <div class="feature-grid">
+      <div class="feature-cell"><div class="ci ci-bl" style="width:36px;height:36px"><svg class="ico" style="width:16px;height:16px"><use href="assets/icons.svg#i-globe"/></svg></div><h4>Global reach, local touch</h4><p>International company with local teams — pan-European delivery with the agility of a regional partner.</p></div>
+      <div class="feature-cell"><div class="ci ci-pu" style="width:36px;height:36px"><svg class="ico" style="width:16px;height:16px"><use href="assets/icons.svg#i-gear"/></svg></div><h4>Vendor-neutral expert opinion</h4><p>Hardware and software providers don't influence our recommendations. Your needs come first.</p></div>
+      <div class="feature-cell"><div class="ci ci-or" style="width:36px;height:36px"><svg class="ico" style="width:16px;height:16px"><use href="assets/icons.svg#i-wrench"/></svg></div><h4>Truly managed services</h4><p>We actively manage, update, and enhance your systems. If something doesn't work, we fix it — we don't blame others.</p></div>
+      <div class="feature-cell"><div class="ci ci-hot" style="width:36px;height:36px"><svg class="ico" style="width:16px;height:16px"><use href="assets/icons.svg#i-trend"/></svg></div><h4>Customer-centric solutions</h4><p>Solutions built for today and designed for tomorrow — architected for longevity and scalability.</p></div>
+    </div>
+  </div>
+  <div class="sec sec-accent-gr sec-about-accreditations sec-band-fixed sec-band-gr">
+    <span class="ey ey-accent-gr">Accreditations</span><h2 class="st">Certified to the<br>highest standards.</h2>
+    <div class="cert-grid">
+      <div class="cert"><div class="cn">ISO 9001</div><div class="cs2">Quality Management</div></div>
+      <div class="cert"><div class="cn">ISO 27001</div><div class="cs2">Information Security</div></div>
+      <div class="cert cert-logo"><img src="assets/certifications/AVIXA_CTS_Color_RGB.png" alt="AVIXA CTS — AV Technology Specialist"></div>
+      <div class="cert"><div class="cn">Prince2</div><div class="cs2">Project Management</div></div>
+      <div class="cert"><div class="cn">Cisco Partner</div><div class="cs2">Certified Integration</div></div>
+      <div class="cert"><div class="cn">Microsoft Partner</div><div class="cs2">Teams Rooms Certified</div></div>
+    </div>
+  </div>
+  <div class="sec sec-about-careers sec-band-fixed">
+    <span class="ey">Careers</span><h2 class="st">Join our team.</h2>
+    <p class="sb">We're a distributed team of engineers, project managers, and service professionals who take pride in keeping complex technology environments running smoothly.</p>
+    <h4 class="about-careers-perks-heading">Why Work at MVC Videra?</h4>
+    <div class="about-careers-perks">
+      <div class="about-careers-perks-grid">
+        <div class="about-careers-perk"><div class="about-careers-perk-title">Flexible Working</div><p>Remote-first roles across DACH, Nordics, UK and Spain.</p></div>
+        <div class="about-careers-perk"><div class="about-careers-perk-title">Global Clients</div><p>Work with Infineon, Vattenfall, Porsche, and VW from day one.</p></div>
+        <div class="about-careers-perk"><div class="about-careers-perk-title">Real Impact</div><p>Your work affects collaboration environments for tens of thousands of people every day.</p></div>
+      </div>
+    </div>
+    <div class="jl">
+      <div class="ji"><div><div class="jt">Senior AV Engineer — DACH</div><div class="jm">Munich or Frankfurt &middot; Full-time</div></div><button class="btn bb" onclick="show('contact')" style="padding:9px 18px;font-size:12px">Apply</button></div>
+      <div class="ji"><div><div class="jt">Hummingbird Platform Engineer</div><div class="jm">Remote — Europe &middot; Full-time</div></div><button class="btn bb" onclick="show('contact')" style="padding:9px 18px;font-size:12px">Apply</button></div>
+      <div class="ji"><div><div class="jt">Project Manager — Nordics</div><div class="jm">Stockholm or Helsinki &middot; Full-time</div></div><button class="btn bb" onclick="show('contact')" style="padding:9px 18px;font-size:12px">Apply</button></div>
+      <div class="ji"><div><div class="jt">Service Desk Engineer</div><div class="jm">Madrid &middot; Full-time &middot; 24/7 rotation</div></div><button class="btn bb" onclick="show('contact')" style="padding:9px 18px;font-size:12px">Apply</button></div>
+    </div>
+  </div>
+  <div class="ctab"><h2>Want to know more<br>about MVC Videra?</h2><p>Talk to our team or explore our case studies.</p><div class="br" style="justify-content:center"><button class="btn bp" onclick="show('contact')">Get in Touch</button><button class="btn bw" onclick="show('case-studies')">Our Case Studies</button></div></div>
+  <div id="ft-about"></div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     CONTACT
+═══════════════════════════════════════════════ -->
+<div id="page-contact" class="page">
+  <div class="sec sec-contact-welcome sec-band-fixed">
+    <div class="contact-split">
+      <div class="contact-intro">
+        <h2 class="contact-headline">Welcome to the future of work.</h2>
+        <h2 class="contact-headline">Welcome to MVC Videra.</h2>
+        <p class="contact-sub">Give us a few details about yourself and describe your inquiry.</p>
+        <p class="contact-sub">We will get back to you as soon as possible.</p>
+      </div>
+      <form class="contact-minimal" onsubmit="event.preventDefault();alert('Demo only — in the live site this submits to HubSpot CRM.')">
+        <div class="cm-row">
+          <div class="cm-field"><label>First name<span class="req">*</span></label><input type="text" required></div>
+          <div class="cm-field"><label>Last name<span class="req">*</span></label><input type="text" required></div>
+        </div>
+        <div class="cm-field"><label>Email<span class="req">*</span></label><input type="email" required></div>
+        <div class="cm-field"><label>Company Name</label><input type="text"></div>
+        <div class="cm-field cm-field-msg"><label>Message</label><textarea rows="3"></textarea></div>
+        <div class="cm-pills">
+          <label class="cm-pill"><input type="checkbox" name="prefs" value="marketing"><span class="cm-pill-ui"></span>Marketing E-mails</label>
+          <label class="cm-pill"><input type="checkbox" name="prefs" value="news"><span class="cm-pill-ui"></span>News &amp; Updates</label>
+          <label class="cm-pill"><input type="checkbox" name="prefs" value="production"><span class="cm-pill-ui"></span>Production Process E-mails</label>
+        </div>
+        <p class="cm-fine">We value your privacy and only use your data to keep you informed. Hence, if you don't want to miss our latest insights, offers and news tick the box below. Don't worry – no spams.</p>
+        <button type="submit" class="btn bp cm-submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+  <div class="sec sec-accent-te sec-contact-info">
+    <div class="g2">
+      <div>
+        <span class="ey" style="margin-bottom:20px">Regional Teams</span>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:32px">
+          <div style="padding:18px 22px;background:var(--li);border-left:3px solid var(--or)"><div style="font-size:13px;font-weight:700;margin-bottom:3px">DACH</div><div style="font-size:11px;color:var(--gy);margin-bottom:3px">Germany &middot; Austria &middot; Switzerland</div><div style="font-size:11px;color:var(--gy)">info@mvcvidera.com</div></div>
+          <div style="padding:18px 22px;background:var(--li);border-left:3px solid var(--bl)"><div style="font-size:13px;font-weight:700;margin-bottom:3px">Northern Europe</div><div style="font-size:11px;color:var(--gy);margin-bottom:3px">Sweden &middot; Finland &middot; Norway &middot; Denmark</div><div style="font-size:11px;color:var(--gy)">info@mvcvidera.com</div></div>
+          <div style="padding:18px 22px;background:var(--li);border-left:3px solid var(--gr)"><div style="font-size:13px;font-weight:700;margin-bottom:3px">UK</div><div style="font-size:11px;color:var(--gy);margin-bottom:3px">United Kingdom</div><div style="font-size:11px;color:var(--gy)">info@mvcvidera.com</div></div>
+        </div>
+        <span class="ey" style="margin-bottom:14px">24/7 Support</span>
+        <div style="padding:18px 22px;background:var(--li);border:1px solid var(--bd);border-radius:12px;margin-bottom:24px"><div style="font-size:12px;font-weight:700;color:var(--k);margin-bottom:3px">Service Desk</div><div style="font-size:11px;color:rgba(0,0,0,0.45);margin-bottom:6px">For existing managed service clients</div><div style="font-size:12px;color:var(--pu);font-weight:500">support@mvcvidera.com</div></div>
+        <span class="ey" style="margin-bottom:14px">Certifications</span>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <div class="cert"><div class="cn">ISO 9001</div><div class="cs2">Quality</div></div>
+          <div class="cert"><div class="cn">ISO 27001</div><div class="cs2">Security</div></div>
+          <div class="cert cert-logo"><img src="assets/certifications/AVIXA_CTS_Color_RGB.png" alt="AVIXA CTS Certified"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="ft-contact"></div>
+</div>
+
+  <script src="js/site.js"></script>
+  <script type="text/babel" src="js/estimator.js"></script>
+</body>
+</html>
